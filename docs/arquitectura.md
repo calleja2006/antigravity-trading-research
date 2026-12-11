@@ -18,6 +18,8 @@ El repositorio configura una investigacion multiagente dentro de Google Antigrav
 
 Clona el repositorio y abre su directorio en Antigravity. Las reglas del workspace estan en `.agent/rules/` y el workflow invocable se encuentra en `.agent/workflows/revision-de-mercado.md`. Los perfiles detallados en `agents/` actuan como contratos de tarea citados por el workflow; la capacidad y cantidad de subagentes disponibles depende de la version y configuracion de Antigravity.
 
-## Estado y extensiones
+## Coste y estado del prototipo
 
-Este starter solo proporciona prompts, reglas y formatos. No contiene conectores de datos, un backend de agentes, calculadora de indicadores, base de datos, interfaz, backtesting ni conexion a brokers. Antes de anadir una fuente, documenta licencia, retraso, cobertura y tratamiento de errores. Antes de hacer una evaluacion cuantitativa, define pruebas reproducibles contra datos historicos y evita filtracion de informacion futura. No habilites ejecucion de operaciones.
+No hay dependencias de software, APIs, proveedores de datos, alojamiento, servicios de pago ni conexiones a brokers. La arquitectura se limita a archivos Markdown y fuentes publicas de acceso gratuito. Antigravity/GitHub y sus cuotas son servicios externos: usa solo opciones gratuitas que esten disponibles y comprueba sus condiciones actuales; no habilites facturacion. No se puede garantizar que un proveedor mantenga una modalidad gratuita para siempre.
+
+Este starter no contiene conectores de datos, un backend de agentes, calculadora de indicadores, base de datos, interfaz, backtesting ni conexion a brokers. Antes de anadir una fuente, documenta licencia, retraso, cobertura y tratamiento de errores. Antes de hacer una evaluacion cuantitativa, define pruebas reproducibles contra datos historicos y evita filtracion de informacion futura. No habilites ejecucion de operaciones.

@@ -1,6 +1,6 @@
 # Contexto de principios de inversion
 
-Este documento aporta marcos educativos, no una estrategia universal ni una imitacion de una persona. Inversores famosos tuvieron epocas, mercados, recursos y tolerancias al riesgo distintos; sus resultados historicos no predicen resultados futuros. Las descripciones siguientes son resumenes originales de ideas publicadas, no citas textuales.
+Este documento aporta marcos educativos, no una estrategia universal ni una imitacion de una persona. Inversores famosos tuvieron epocas, mercados, recursos y tolerancias al riesgo distintos; sus resultados historicos no predicen resultados futuros. No es necesario comprar libros o suscribirse a servicios para usar este prototipo. Las descripciones son resumenes breves en palabras propias, no citas textuales.
 
 ## Marcos que inspiran preguntas
 
@@ -18,14 +18,16 @@ Este documento aporta marcos educativos, no una estrategia universal ni una imit
 
 Los agentes utilizan estos marcos como preguntas de comprobacion, no como autoridades que sustituyen evidencia. Ningun marco gana por votacion o prestigio. El informe debe mostrar argumentos contrarios, calidad de datos, horizonte y que podria invalidar cada hipotesis. No se asigna un "puntaje Buffett" ni se afirma replicar rentabilidades historicas.
 
-## Lecturas y fuentes primarias
+## Lecturas y datos gratuitos
 
-- Benjamin Graham, *The Intelligent Investor* (ediciones revisadas; obra protegida, no reproducir pasajes): https://www.harpercollins.com/products/the-intelligent-investor-benjamin-graham
+Estas fuentes se pueden consultar sin comprar los libros citados en otras partes de la literatura financiera. La disponibilidad, condiciones y URLs pueden cambiar; comprueba siempre los terminos del proveedor.
+
 - Cartas a accionistas de Berkshire Hathaway: https://www.berkshirehathaway.com/letters/letters.html
-- John C. Bogle, *The Little Book of Common Sense Investing*: https://www.wiley.com/en-us/The+Little+Book+of+Common+Sense+Investing%2C+10th+Anniversary+Edition-p-9781119404507
-- Howard Marks, memos de Oaktree: https://www.oaktreecapital.com/insights/memo
-- Ray Dalio, *Principles for Navigating Big Debt Crises*: https://www.principles.com/big-debt-crises/
-- Peter Lynch, *One Up On Wall Street*: https://www.simonandschuster.com/books/One-Up-On-Wall-Street/Peter-Lynch/9780743200400
-- George Soros, *The Alchemy of Finance*: https://www.wiley.com/en-us/The+Alchemy+of+Finance%3A+Reading+the+Mind+of+the+Market-p-9780471445494
+- Memos publicados por Oaktree Capital: https://www.oaktreecapital.com/insights/memo
+- EDGAR, informes y presentaciones regulatorias de empresas en EE.UU. (SEC): https://www.sec.gov/edgar/search/
+- FRED, series macroeconomicas publicas de la Reserva Federal de St. Louis: https://fred.stlouisfed.org/
+- U.S. Bureau of Labor Statistics, estadisticas y comunicados: https://www.bls.gov/
+- Investor.gov, materiales educativos de la SEC: https://www.investor.gov/introduction-investing
+- Bogleheads Wiki, recurso comunitario gratuito sobre inversion diversificada: https://www.bogleheads.org/wiki/Main_Page
 
-Las fuentes pueden cambiar de URL y algunas lecturas son de pago. Usa referencias para localizar las ideas originales; no copies libros, cartas o memos completos en prompts o datos del agente.
+Los agentes no deben copiar libros, cartas o memos completos. El acceso gratuito a una pagina no siempre concede derechos para redistribuir sus datos o contenidos.

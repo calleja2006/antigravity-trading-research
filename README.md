@@ -27,6 +27,10 @@ Cada informe debe registrar fecha/hora y zona horaria, activo, horizonte, fuente
 
 Usa la plantilla de [`docs/plantilla-informe.md`](docs/plantilla-informe.md) y consulta [`docs/datos-y-limitaciones.md`](docs/datos-y-limitaciones.md) antes de interpretar graficos o cifras.
 
+## Coste cero como requisito
+
+El prototipo no integra APIs, servicios de datos, hosting, suscripciones, libros de pago ni conexiones a brokers. La documentacion recomienda fuentes publicas de acceso gratuito y herramientas gratuitas si estan disponibles; no hay dependencias de software que instalar. Para Antigravity y GitHub, usa un plan gratuito si esta disponible y comprueba sus condiciones y limites actuales: precios y cuotas pueden cambiar, asi que no se puede prometer que un proveedor externo mantenga siempre una opcion gratuita. No habilites facturacion ni conectes un servicio que solicite un plan de pago. Ver [`docs/costos-y-recursos-gratuitos.md`](docs/costos-y-recursos-gratuitos.md).
+
 ## Principios de seguridad y alcance
 
 - No ejecuta operaciones, no conecta a cuentas de corretaje y no gestiona dinero.
@@ -40,4 +44,4 @@ Lee [`docs/principios-inversion.md`](docs/principios-inversion.md) para el conte
 
 ## Estado del proyecto
 
-Este repositorio contiene configuracion e instrucciones para un prototipo de investigacion dentro de Antigravity. Aun no integra proveedores de datos financieros, una base historica, ejecucion de estrategias ni backtesting validado. La informacion y analisis generados dependen de la calidad y actualidad de las fuentes que se proporcionen.
+Este repositorio contiene configuracion e instrucciones para un prototipo de investigacion dentro de Antigravity. Aun no integra proveedores de datos financieros, una base historica, ejecucion de estrategias ni backtesting validado. La informacion y analisis generados dependen de la calidad y actualidad de las fuentes gratuitas que se proporcionen.
